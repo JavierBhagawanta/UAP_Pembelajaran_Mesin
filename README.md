@@ -11,11 +11,11 @@ Pengguna mengunggah foto brokoli, wortel, mentimun, kentang atau tomat. Penyarin
 
 | Keperluan | Status |
 |---|---|
-| Repository GitHub Javier | Belum diisi; menunggu repository tujuan |
-| Live demo | Belum dipublikasikan dan belum diverifikasi |
+| Repository GitHub Javier | [JavierBhagawanta/UAP_Pembelajaran_Mesin](https://github.com/JavierBhagawanta/UAP_Pembelajaran_Mesin) |
+| Live demo Railway | [Buka SayurVision](https://sayurvision-javier-production.up.railway.app/) |
 | Sumber dataset | [Vegetable Image Dataset — misrakahmed](https://www.kaggle.com/datasets/misrakahmed/vegetable-image-dataset) |
 
-Isi URL nyata setelah publikasi; [checklist pengumpulan](docs/PENGUMPULAN.md).
+Deployment Railway berhasil; uji publik terbatas ditunjukkan melalui screenshot pengguna pada 27 Desember 2026. Pengisian spreadsheet dan pengecekan mobile/unduh CSV belum dikonfirmasi. [Checklist pengumpulan](docs/PENGUMPULAN.md) masih perlu diperbarui mengikuti status terbaru.
 
 ## Dataset dan audit
 
@@ -125,7 +125,16 @@ check_api memakai stub untuk menguji kontrak dan sengaja menghasilkan log Runtim
 
 ## Deployment dan struktur
 
-[Konfigurasi dan langkah deploy](docs/DEPLOYMENT.md). Docker membangun React dan menyajikannya melalui Flask/Gunicorn satu layanan. Dockerfile menyertakan validator.py. render.yaml adalah **kandidat** Render Free, belum bukti cocok RAM. Health /api/health bukan uji inferensi.
+Aplikasi telah dideploy ke **Railway** melalui repository GitHub. Docker membangun React dan Flask/Gunicorn menyajikan frontend serta API dalam satu layanan. Dockerfile menyertakan validator.py dan ketiga bobot model. Health /api/health bukan pengujian inferensi.
+
+- Live demo: https://sayurvision-javier-production.up.railway.app/
+- Railway menampilkan status Deployment successful / Active pada screenshot pengguna.
+- Pengukuran proses lokal Windows yang dikirim pengguna: peak **437,62 MiB**, setelah 10 permintaan berurutan pada lima foto contoh dengan model asli dan Grad-CAM. Ini bukan total RAM container Linux atau pengujian beban bersamaan.
+- Uji publik yang terlihat: foto kentang diterima, CNN memprediksi Kentang (99,90%) dan MobileNetV2 Kentang (100,00%); tombol Input/Grad-CAM menampilkan kedua visual. Satu foto kucing ditolak dengan skor tampilan 0,00%.
+- Halaman Beranda, Evaluasi, Dataset, dan Metode tampil pada screenshot URL publik. Uji ini terbatas, bukan evaluasi akurasi eksternal.
+- Akun Railway saat deployment menggunakan Trial. Pantau batas resource, kredit dan status layanan pada dashboard; keberhasilan Trial tidak menjamin kecocokan atau ketersediaan jangka panjang paket Free.
+
+File render.yaml dan [panduan deployment awal](docs/DEPLOYMENT.md) disimpan sebagai alternatif konfigurasi Render, **bukan host aktif**. Upaya Render dihentikan pada tahap penambahan kartu; tidak ada klaim deployment Render berhasil.
 
 | Lokasi | Isi |
 |---|---|
@@ -139,6 +148,20 @@ Dataset gambar penuh tidak disertakan; sumber, manifest dan contoh tersedia.
 
 ## Status verifikasi
 
-Artefak test, matriks, Macro-F1, manifest dan metadata validator telah dihitung ulang dan cocok. Pengguna melaporkan halaman lokal aman dan Input/Grad-CAM stabil. Build produksi dalam container, RAM dan URL publik belum teruji pada lingkungan penyusun paket.
+Artefak test, matriks, Macro-F1, manifest dan metadata validator telah dihitung ulang dan cocok. Pengguna melaporkan halaman lokal aman dan Input/Grad-CAM stabil.
+
+| Pemeriksaan | Status / bukti |
+|---|---|
+| Konsistensi artefak model dan metrik | Lolos pemeriksaan artefak |
+| Inferensi lokal dan RAM proses | Output terminal pengguna; peak 437,62 MiB |
+| Deployment Railway | Active / deployment successful pada screenshot |
+| Prediksi kentang dan Grad-CAM di URL publik | Berhasil pada contoh yang ditunjukkan pengguna |
+| Penolakan satu foto kucing di URL publik | Berhasil pada contoh yang ditunjukkan pengguna |
+| Tampilan halaman utama | Screenshot publik Beranda, Evaluasi, Dataset, Metode tersedia |
+| Unduh CSV, tampilan HP, pengujian beban dan ketersediaan jangka panjang | Belum dikonfirmasi |
+| Spreadsheet pengumpulan | Belum dikonfirmasi |
+
+Bukti runtime dan tampilan publik di atas berasal dari pengguna, bukan pengujian browser independen oleh penyusun README. Catatan verifikasi/pengumpulan dalam folder docs merupakan catatan tahap persiapan dan akan diselaraskan sesudah langkah README ini.
 
 [Hasil pemeriksaan](docs/VERIFIKASI.md) · [Panduan demo](docs/DEMO.md) · [Pengumpulan](docs/PENGUMPULAN.md)
+
