@@ -1,0 +1,3 @@
+PASS CNN Scratch: 99.00% accuracy, 98.9976% macro F1; prediction CSV, matrix, model ZIP consistent.
+PASS MobileNetV2: 100.00% accuracy, 100.0000% macro F1; prediction CSV, matrix, model ZIP consistent.
+PASS dataset, label mapping, and all evaluation artifacts.

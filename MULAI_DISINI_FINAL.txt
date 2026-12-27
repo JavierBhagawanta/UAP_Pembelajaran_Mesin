@@ -1,0 +1,32 @@
+PAKET FINAL SAYURVISION JAVIER
+============================
+Isi paket: Professional V2 + bobot asli + notebook + README final
++ Dockerfile diperbaiki + konfigurasi Render + alat ukur RAM + panduan demo.
+
+Akun GitHub tujuan: Javier, sesuai pilihan pengguna.
+Repository dan URL publik belum tersedia.
+
+1. Simpan backup proyek lokal yang sudah berfungsi.
+2. Ekstrak paket ke folder terpisah untuk persiapan GitHub.
+3. Baca README.md dan docs/PENGUMPULAN.md.
+4. Untuk mengukur RAM memakai environment lama yang sudah bekerja,
+   salin measure_memory.py dari paket ini ke folder proyek lama yang
+   langsung berisi app.py, core.py, validator.py dan artifacts.
+   Tidak perlu mengganti frontend atau melatih ulang.
+5. Dari terminal folder proyek lama:
+   py -3.13 -m pdm run python measure_memory.py
+6. Kirim file memory_report.json yang dihasilkan.
+7. Buat repository kosong memakai akun GitHub Javier dan kirim URL-nya.
+8. Deployment menunggu kecocokan RAM dan repository. Panduan tersedia
+   pada docs/DEPLOYMENT.md; jangan membeli/upgrade hosting sebelum
+   kebutuhan dan biaya diputuskan.
+
+Jika ingin memindahkan hasil revisi dokumentasi/deploy ke proyek lama:
+salin README.md, Dockerfile, render.yaml, measure_memory.py, folder docs,
+CSV uji_manual_lanjutan_threshold50.csv ke artifacts/validator, dan
+notebook replay threshold dari paket ini. Merge folder, jangan menghapus
+folder lama atau menyalin .venv antar komputer.
+
+Data model dan hasil test dipertahankan. Observasi foto lanjutan
+dipisah dari CSV putaran awal; skor tampilan dibulatkan dan sebagian
+foto diulang. Lihat batasan README dan docs/VERIFIKASI.md.

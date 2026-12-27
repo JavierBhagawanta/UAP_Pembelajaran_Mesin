@@ -1,0 +1,6 @@
+,Broccoli,Carrot,Cucumber,Potato,Tomato
+Broccoli,200,0,0,0,0
+Carrot,0,200,0,0,0
+Cucumber,0,0,200,0,0
+Potato,0,0,0,200,0
+Tomato,0,0,0,0,200

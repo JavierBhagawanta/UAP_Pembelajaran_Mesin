@@ -1,0 +1,49 @@
+{
+  "input_shape": [
+    160,
+    160,
+    3
+  ],
+  "input_rgb_range": [
+    0,
+    255
+  ],
+  "classes": [
+    "Broccoli",
+    "Carrot",
+    "Cucumber",
+    "Potato",
+    "Tomato"
+  ],
+  "tensorflow_version": "2.22.0",
+  "resize_method": "bilinear",
+  "normalization_inside_model": true,
+  "models": {
+    "CNN Scratch": {
+      "file": "cnn_scratch.keras",
+      "gradcam_layer": "cnn_last_conv",
+      "logits_layer": "logits",
+      "checkpoint": {
+        "stage": "cnn_scratch",
+        "epochs_run": 20,
+        "best_epoch": 18,
+        "best_val_loss": 0.0321068689227104,
+        "val_accuracy_at_best_loss": 0.99099999666214,
+        "training_seconds": 135.44691661000002
+      }
+    },
+    "MobileNetV2": {
+      "file": "mobilenetv2.keras",
+      "gradcam_layer": "mobilenet_last_conv",
+      "logits_layer": "logits",
+      "checkpoint": {
+        "stage": "mobilenet_finetune",
+        "epochs_run": 7,
+        "best_epoch": 3,
+        "best_val_loss": 1.165981188933074e-06,
+        "val_accuracy_at_best_loss": 1.0,
+        "training_seconds": 83.74596906
+      }
+    }
+  }
+}

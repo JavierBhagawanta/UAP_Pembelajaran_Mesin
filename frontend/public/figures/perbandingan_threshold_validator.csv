@@ -1,0 +1,9 @@
+split,source,samples,correct_original,rate_original,correct_threshold50,rate_threshold50
+challenge,cifar_unseen,400,400,1.0,400,1.0
+challenge,vegetable_unseen,400,339,0.8475,249,0.6225
+test,cifar_known,800,800,1.0,800,1.0
+test,vegetable_known,1600,1599,0.999375,1597,0.998125
+test,vegetable_valid,1000,981,0.981,1000,1.0
+validation,cifar_known,800,800,1.0,800,1.0
+validation,vegetable_known,1600,1600,1.0,1596,0.9975
+validation,vegetable_valid,1000,983,0.983,998,0.998

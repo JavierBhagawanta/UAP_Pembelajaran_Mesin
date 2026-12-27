@@ -1,0 +1,16 @@
+foto,kelas_aktual,target,skor_valid_persen_tampilan,diterima,cnn_prediksi,cnn_confidence_persen_tampilan,mobilenetv2_prediksi,mobilenetv2_confidence_persen_tampilan,catatan
+Brokoli segar,Brokoli,1,85.82,1,Tomat,70.75,Brokoli,100,Foto sama dengan putaran awal
+Wortel berdaun,Wortel,1,82.02,1,Tomat,100,Wortel,100,
+Wortel latar putih,Wortel,1,0.03,0,,,,,Target ditolak
+Kentang,Kentang,1,99.99,1,Kentang,100,Kentang,100,
+Mentimun foto baru,Mentimun,1,8,0,,,,,Target ditolak
+Mentimun di tanaman,Mentimun,1,56.53,1,Brokoli,100,Mentimun,100,Foto sama dengan putaran awal
+Tomat foto baru 1,Tomat,1,100,1,Tomat,100,Tomat,100,
+Tomat foto baru 2,Tomat,1,100,1,Tomat,96.36,Tomat,100,
+Cabai di tanaman,Non-target,0,98.6,1,Tomat,99.98,Tomat,100,Foto sama dengan putaran awal; false acceptance
+Cabai di mangkuk,Non-target,0,4.41,0,,,,,
+Cabai di pasar,Non-target,0,34.52,0,,,,,
+Kucing,Non-target,0,0,0,,,,,
+Motor foto 1,Non-target,0,82.31,1,Kentang,97.27,Tomat,88.19,False acceptance
+Motor foto 2,Non-target,0,0.08,0,,,,,
+Motor foto 3,Non-target,0,0.07,0,,,,,

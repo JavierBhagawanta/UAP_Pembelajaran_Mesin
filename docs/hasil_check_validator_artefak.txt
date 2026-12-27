@@ -1,0 +1,10 @@
+PASS challenge/cifar_unseen: 400/400 (100.00%)
+PASS challenge/vegetable_unseen: 249/400 (62.25%)
+PASS test/cifar_known: 800/800 (100.00%)
+PASS test/vegetable_known: 1597/1600 (99.81%)
+PASS test/vegetable_valid: 1000/1000 (100.00%)
+PASS validation/cifar_known: 800/800 (100.00%)
+PASS validation/vegetable_known: 1596/1600 (99.75%)
+PASS validation/vegetable_valid: 998/1000 (99.80%)
+PASS original and active review evidence. Note: threshold 50% fails the original unseen-vegetable rejection criterion.
+PASS metadata, threshold, model SHA256 and evaluation evidence: accuracy 99.91%

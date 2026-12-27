@@ -1,0 +1,12 @@
+foto,asal,kelas_aktual,skor_valid_persen_tampilan,threshold_persen,keputusan,cnn_prediksi,cnn_confidence_persen_tampilan,mobilenetv2_prediksi,mobilenetv2_confidence_persen_tampilan,catatan
+Tomat dalam pot,Google,Tomat,79.52,50,lolos,Brokoli,79.10,Tomat,100.00,foto lama diuji ulang
+Mentimun di tanaman,Google,Mentimun,56.53,50,lolos,Brokoli,100.00,Mentimun,100.00,foto lama diuji ulang
+Wortel di mangkuk,Google,Wortel,88.26,50,lolos,Tomat,100.00,Wortel,99.96,foto lama diuji ulang
+Brokoli matang,Google,Brokoli,86.19,50,lolos,Mentimun,59.17,Brokoli,100.00,foto lama diuji ulang
+Brokoli segar,Google,Brokoli,85.82,50,lolos,Tomat,70.75,Brokoli,100.00,foto tambahan
+Kentang,Google,Kentang,100.00,50,lolos,Kentang,100.00,Kentang,100.00,foto lama diuji ulang
+Cabai,Google,Di luar 5 kelas,98.60,50,lolos,Tomat,99.98,Tomat,100.00,false acceptance
+Motor dan manusia,Kamera Canon,Non-sayuran,0.00,50,ditolak,,,,,foto lama diuji ulang
+Kucing,Google,Non-sayuran,0.09,50,ditolak,,,,,foto tambahan
+Mobil,Google,Non-sayuran,0.17,50,ditolak,,,,,foto tambahan
+Sekelompok manusia,Google,Non-sayuran,0.00,50,ditolak,,,,,foto tambahan

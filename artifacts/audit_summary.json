@@ -1,0 +1,24 @@
+{
+  "original_images": 21000,
+  "original_classes": 15,
+  "selected_images_before_cleaning": 7000,
+  "valid_images_before_deduplication": 7000,
+  "corrupt_images": 0,
+  "identical_duplicates_removed": 1,
+  "identical_groups_across_split": 0,
+  "conflicting_label_groups": 0,
+  "clean_images": 6999,
+  "classes": [
+    "Broccoli",
+    "Carrot",
+    "Cucumber",
+    "Potato",
+    "Tomato"
+  ],
+  "split_counts": {
+    "train": 4999,
+    "validation": 1000,
+    "test": 1000
+  },
+  "limitation": "Exact RGB pixel hash only; no perceptual near-duplicate audit."
+}

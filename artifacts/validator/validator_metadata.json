@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "model_file": "validator.keras",
+  "model_sha256": "ec31a724bcba8bfb8516db1aafbb251ced581b8ca3b3d40d1170dfa3a2e12144",
+  "tensorflow_version": "2.22.0",
+  "keras_version": "3.15.1",
+  "model_type": "binary_input_gate_mobilenetv2_alpha_0.5",
+  "input_shape": [
+    160,
+    160,
+    3
+  ],
+  "input_range": [
+    0,
+    255
+  ],
+  "preprocessing": "EXIF transpose, RGB, PIL bilinear resize; rescaling in model",
+  "valid_classes": [
+    "Broccoli",
+    "Carrot",
+    "Cucumber",
+    "Potato",
+    "Tomato"
+  ],
+  "output": "sigmoid valid_score; higher means accept",
+  "valid_label": 1,
+  "invalid_label": 0,
+  "threshold": 0.5,
+  "accept_rule": "valid_score >= threshold",
+  "threshold_source": "manual local adjustment following qualitative photo tests; not independent calibration",
+  "seed": 42,
+  "best_epoch": 10,
+  "parameters": 870321,
+  "model_size_mib": 3.891092300415039,
+  "source_limitations": [
+    "CIFAR-100 negatives are upscaled from 32x32; source bias possible.",
+    "Exact hashes only; near duplicates not fully detected.",
+    "A binary gate can falsely accept novel images or reject valid inputs.",
+    "External ad hoc photos are not a representative statistical evaluation."
+  ],
+  "unseen_vegetable_classes": [
+    "Capsicum",
+    "Pumpkin"
+  ],
+  "unseen_cifar_ids": [
+    7,
+    8,
+    12,
+    17,
+    36,
+    45,
+    47,
+    49,
+    54,
+    61,
+    63,
+    68,
+    71,
+    73,
+    75,
+    83,
+    84,
+    86,
+    89,
+    94
+  ],
+  "offline_review_pass": false,
+  "review_criteria": {
+    "valid_acceptance_min": 0.95,
+    "valid_per_class_min": 0.9,
+    "known_vegetable_rejection_min": 0.9,
+    "known_cifar_rejection_min": 0.9,
+    "unseen_vegetable_rejection_min": 0.8,
+    "unseen_cifar_rejection_min": 0.8
+  },
+  "review_results": {
+    "valid_acceptance_min": 0.998,
+    "valid_per_class_min": 0.99,
+    "known_vegetable_rejection_min": 0.9975,
+    "known_cifar_rejection_min": 1.0,
+    "unseen_vegetable_rejection_min": 0.6225,
+    "unseen_cifar_rejection_min": 1.0
+  },
+  "external_photos_processed": 0,
+  "deployment_status": "local_demo_only_threshold_adjusted",
+  "historical_review": {
+    "threshold": 0.9931128621101379,
+    "threshold_source": "validation only",
+    "offline_review_pass": true,
+    "review_results": {
+      "valid_acceptance_min": 0.981,
+      "valid_per_class_min": 0.95,
+      "known_vegetable_rejection_min": 0.999375,
+      "known_cifar_rejection_min": 1.0,
+      "unseen_vegetable_rejection_min": 0.8475,
+      "unseen_cifar_rejection_min": 1.0
+    }
+  },
+  "manual_photo_observations": 11
+}

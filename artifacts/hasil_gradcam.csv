@@ -1,0 +1,11 @@
+file,aktual,model,prediksi,confidence,heatmap_nonzero
+00163.jpg,Broccoli,CNN Scratch,Broccoli,0.9995461106300354,True
+00163.jpg,Broccoli,MobileNetV2,Broccoli,1.0,True
+00228.jpg,Carrot,CNN Scratch,Carrot,0.9992258548736572,True
+00228.jpg,Carrot,MobileNetV2,Carrot,1.0,True
+00406.jpg,Cucumber,CNN Scratch,Cucumber,0.9812548160552979,True
+00406.jpg,Cucumber,MobileNetV2,Cucumber,0.9999998807907104,True
+00789.jpg,Potato,CNN Scratch,Potato,0.9999070167541504,True
+00789.jpg,Potato,MobileNetV2,Potato,1.0,True
+00870.jpg,Tomato,CNN Scratch,Tomato,0.6961139440536499,True
+00870.jpg,Tomato,MobileNetV2,Tomato,1.0,True

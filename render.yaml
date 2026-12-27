@@ -1,0 +1,9 @@
+# A candidate free deployment; RAM suitability must be measured first.
+services:
+  - type: web
+    name: sayurvision-javier
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health

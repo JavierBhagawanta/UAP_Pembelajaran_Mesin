@@ -1,0 +1,4 @@
+stage,epochs_run,best_epoch,best_val_loss,val_accuracy_at_best_loss,training_seconds
+cnn_scratch,20,18,0.0321068689227104,0.99099999666214,135.44691661000002
+mobilenet_head,12,11,3.014767571585253e-05,1.0,116.79020128500008
+mobilenet_finetune,7,3,1.165981188933074e-06,1.0,83.74596906

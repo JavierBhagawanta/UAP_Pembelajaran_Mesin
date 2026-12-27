@@ -1,0 +1,327 @@
+{
+  "classes": [
+    {
+      "key": "Broccoli",
+      "name": "Brokoli",
+      "photo": "/specimens/broccoli.webp",
+      "train": 1000,
+      "validation": 200,
+      "test": 200
+    },
+    {
+      "key": "Carrot",
+      "name": "Wortel",
+      "photo": "/specimens/carrot.webp",
+      "train": 1000,
+      "validation": 200,
+      "test": 200
+    },
+    {
+      "key": "Cucumber",
+      "name": "Mentimun",
+      "photo": "/specimens/cucumber.webp",
+      "train": 1000,
+      "validation": 200,
+      "test": 200
+    },
+    {
+      "key": "Potato",
+      "name": "Kentang",
+      "photo": "/specimens/potato.webp",
+      "train": 1000,
+      "validation": 200,
+      "test": 200
+    },
+    {
+      "key": "Tomato",
+      "name": "Tomat",
+      "photo": "/specimens/tomato.webp",
+      "train": 999,
+      "validation": 200,
+      "test": 200
+    }
+  ],
+  "audit": {
+    "original_images": 21000,
+    "original_classes": 15,
+    "selected_images_before_cleaning": 7000,
+    "valid_images_before_deduplication": 7000,
+    "corrupt_images": 0,
+    "identical_duplicates_removed": 1,
+    "identical_groups_across_split": 0,
+    "conflicting_label_groups": 0,
+    "clean_images": 6999,
+    "classes": [
+      "Broccoli",
+      "Carrot",
+      "Cucumber",
+      "Potato",
+      "Tomato"
+    ],
+    "split_counts": {
+      "train": 4999,
+      "validation": 1000,
+      "test": 1000
+    },
+    "limitation": "Exact RGB pixel hash only; no perceptual near-duplicate audit."
+  },
+  "config": {
+    "experiment_version": "v1",
+    "dataset_fingerprint": "60452cb5cb5bc4c0609cbafa229156bdbca9d83398bb84ffd9c1f005d3330f4c",
+    "classes": [
+      "Broccoli",
+      "Carrot",
+      "Cucumber",
+      "Potato",
+      "Tomato"
+    ],
+    "split_counts": {
+      "train": 4999,
+      "validation": 1000,
+      "test": 1000
+    },
+    "image_size": [
+      160,
+      160
+    ],
+    "batch_size": 32,
+    "seed": 42,
+    "cnn_epochs": 20,
+    "head_epochs": 12,
+    "finetune_epochs": 8,
+    "early_stopping_patience": 4,
+    "finetune_last_layers": 30,
+    "cnn_lr": 0.001,
+    "head_lr": 0.001,
+    "finetune_lr": 1e-05,
+    "augmentation": "none",
+    "checkpoint_monitor": "val_loss",
+    "tensorflow_version": "2.22.0"
+  },
+  "models": [
+    {
+      "name": "CNN Scratch",
+      "key": "cnn_scratch",
+      "metadata": {
+        "file": "cnn_scratch.keras",
+        "gradcam_layer": "cnn_last_conv",
+        "logits_layer": "logits",
+        "checkpoint": {
+          "stage": "cnn_scratch",
+          "epochs_run": 20,
+          "best_epoch": 18,
+          "best_val_loss": 0.0321068689227104,
+          "val_accuracy_at_best_loss": 0.99099999666214,
+          "training_seconds": 135.44691661000002
+        }
+      },
+      "accuracy": 0.99,
+      "precision": 0.9900806194169863,
+      "recall": 0.99,
+      "f1": 0.9899763896877614,
+      "loss": 0.0365167586709404,
+      "testSamples": 1000,
+      "parameters": 110405,
+      "size": 0.4652070999145508,
+      "matrix": [
+        [
+          199,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          199,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          200,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          199,
+          0
+        ],
+        [
+          2,
+          0,
+          5,
+          0,
+          193
+        ]
+      ],
+      "report": [
+        {
+          "label": "Broccoli",
+          "precision": 0.9900497512437811,
+          "recall": 0.995,
+          "f1-score": 0.9925187032418953,
+          "support": 200.0
+        },
+        {
+          "label": "Carrot",
+          "precision": 0.995,
+          "recall": 0.995,
+          "f1-score": 0.995,
+          "support": 200.0
+        },
+        {
+          "label": "Cucumber",
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1-score": 0.9876543209876543,
+          "support": 200.0
+        },
+        {
+          "label": "Potato",
+          "precision": 1.0,
+          "recall": 0.995,
+          "f1-score": 0.9974937343358395,
+          "support": 200.0
+        },
+        {
+          "label": "Tomato",
+          "precision": 0.9897435897435898,
+          "recall": 0.965,
+          "f1-score": 0.9772151898734177,
+          "support": 200.0
+        }
+      ]
+    },
+    {
+      "name": "MobileNetV2",
+      "key": "mobilenetv2",
+      "metadata": {
+        "file": "mobilenetv2.keras",
+        "gradcam_layer": "mobilenet_last_conv",
+        "logits_layer": "logits",
+        "checkpoint": {
+          "stage": "mobilenet_finetune",
+          "epochs_run": 7,
+          "best_epoch": 3,
+          "best_val_loss": 1.165981188933074e-06,
+          "val_accuracy_at_best_loss": 1.0,
+          "training_seconds": 83.74596906
+        }
+      },
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "loss": 1.8932236939364506e-06,
+      "testSamples": 1000,
+      "parameters": 2422597,
+      "size": 9.809059143066406,
+      "matrix": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          200,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          200,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          200,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          200
+        ]
+      ],
+      "report": [
+        {
+          "label": "Broccoli",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        {
+          "label": "Carrot",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        {
+          "label": "Cucumber",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        {
+          "label": "Potato",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        },
+        {
+          "label": "Tomato",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 200.0
+        }
+      ]
+    }
+  ],
+  "training": [
+    {
+      "stage": "cnn_scratch",
+      "epochs_run": "20",
+      "best_epoch": "18",
+      "best_val_loss": "0.0321068689227104",
+      "val_accuracy_at_best_loss": "0.99099999666214",
+      "training_seconds": "135.44691661000002"
+    },
+    {
+      "stage": "mobilenet_head",
+      "epochs_run": "12",
+      "best_epoch": "11",
+      "best_val_loss": "3.014767571585253e-05",
+      "val_accuracy_at_best_loss": "1.0",
+      "training_seconds": "116.79020128500008"
+    },
+    {
+      "stage": "mobilenet_finetune",
+      "epochs_run": "7",
+      "best_epoch": "3",
+      "best_val_loss": "1.165981188933074e-06",
+      "val_accuracy_at_best_loss": "1.0",
+      "training_seconds": "83.74596906"
+    }
+  ]
+}

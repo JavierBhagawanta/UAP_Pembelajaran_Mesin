@@ -1,0 +1,9 @@
+split,source,label,samples,accepted,correct,gate_correct_rate,rejected
+challenge,cifar_unseen,0,400,0,400,1.0,400
+challenge,vegetable_unseen,0,400,151,249,0.6225,249
+test,cifar_known,0,800,0,800,1.0,800
+test,vegetable_known,0,1600,3,1597,0.998125,1597
+test,vegetable_valid,1,1000,1000,1000,1.0,0
+validation,cifar_known,0,800,0,800,1.0,800
+validation,vegetable_known,0,1600,4,1596,0.9975,1596
+validation,vegetable_valid,1,1000,998,998,0.998,2

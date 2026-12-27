@@ -1,0 +1,33 @@
+{
+  "experiment_version": "v1",
+  "dataset_fingerprint": "60452cb5cb5bc4c0609cbafa229156bdbca9d83398bb84ffd9c1f005d3330f4c",
+  "classes": [
+    "Broccoli",
+    "Carrot",
+    "Cucumber",
+    "Potato",
+    "Tomato"
+  ],
+  "split_counts": {
+    "train": 4999,
+    "validation": 1000,
+    "test": 1000
+  },
+  "image_size": [
+    160,
+    160
+  ],
+  "batch_size": 32,
+  "seed": 42,
+  "cnn_epochs": 20,
+  "head_epochs": 12,
+  "finetune_epochs": 8,
+  "early_stopping_patience": 4,
+  "finetune_last_layers": 30,
+  "cnn_lr": 0.001,
+  "head_lr": 0.001,
+  "finetune_lr": 1e-05,
+  "augmentation": "none",
+  "checkpoint_monitor": "val_loss",
+  "tensorflow_version": "2.22.0"
+}

@@ -1,0 +1,7 @@
+kriteria,target,hasil,lolos
+valid_acceptance_min,0.95,0.998,True
+valid_per_class_min,0.9,0.99,True
+known_vegetable_rejection_min,0.9,0.9975,True
+known_cifar_rejection_min,0.9,1.0,True
+unseen_vegetable_rejection_min,0.8,0.6225,False
+unseen_cifar_rejection_min,0.8,1.0,True

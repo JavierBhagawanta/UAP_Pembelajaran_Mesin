@@ -1,0 +1,163 @@
+{
+  "threshold": 0.5,
+  "testAccuracy": 0.9991176470588236,
+  "testSamples": 3400,
+  "bestEpoch": 10,
+  "parameters": 870321,
+  "size": 3.891092300415039,
+  "test": [
+    {
+      "split": "test",
+      "source": "cifar_known",
+      "samples": 800,
+      "accepted": 0,
+      "correct": 800,
+      "rejected": 800,
+      "label": 0,
+      "rate": 1.0
+    },
+    {
+      "split": "test",
+      "source": "vegetable_known",
+      "samples": 1600,
+      "accepted": 3,
+      "correct": 1597,
+      "rejected": 1597,
+      "label": 0,
+      "rate": 0.998125
+    },
+    {
+      "split": "test",
+      "source": "vegetable_valid",
+      "samples": 1000,
+      "accepted": 1000,
+      "correct": 1000,
+      "rejected": 0,
+      "label": 1,
+      "rate": 1.0
+    }
+  ],
+  "challenge": [
+    {
+      "split": "challenge",
+      "source": "cifar_unseen",
+      "samples": 400,
+      "accepted": 0,
+      "correct": 400,
+      "rejected": 400,
+      "label": 0,
+      "rate": 1.0
+    },
+    {
+      "split": "challenge",
+      "source": "vegetable_unseen",
+      "samples": 400,
+      "accepted": 151,
+      "correct": 249,
+      "rejected": 249,
+      "label": 0,
+      "rate": 0.6225
+    }
+  ],
+  "unseenVegetables": [
+    {
+      "split": "challenge",
+      "source": "vegetable_unseen",
+      "category": "Capsicum",
+      "samples": 200,
+      "accepted": 120,
+      "correct": 80,
+      "rejected": 80,
+      "label": 0,
+      "rate": 0.4
+    },
+    {
+      "split": "challenge",
+      "source": "vegetable_unseen",
+      "category": "Pumpkin",
+      "samples": 200,
+      "accepted": 31,
+      "correct": 169,
+      "rejected": 169,
+      "label": 0,
+      "rate": 0.845
+    }
+  ],
+  "baselineThreshold": 0.9931128621101379,
+  "baselineTestAccuracy": 0.9941176470588236,
+  "comparison": [
+    {
+      "split": "challenge",
+      "source": "cifar_unseen",
+      "samples": 400,
+      "correct_original": 400,
+      "rate_original": 1.0,
+      "correct_threshold50": 400,
+      "rate_threshold50": 1.0
+    },
+    {
+      "split": "challenge",
+      "source": "vegetable_unseen",
+      "samples": 400,
+      "correct_original": 339,
+      "rate_original": 0.8475,
+      "correct_threshold50": 249,
+      "rate_threshold50": 0.6225
+    },
+    {
+      "split": "test",
+      "source": "cifar_known",
+      "samples": 800,
+      "correct_original": 800,
+      "rate_original": 1.0,
+      "correct_threshold50": 800,
+      "rate_threshold50": 1.0
+    },
+    {
+      "split": "test",
+      "source": "vegetable_known",
+      "samples": 1600,
+      "correct_original": 1599,
+      "rate_original": 0.999375,
+      "correct_threshold50": 1597,
+      "rate_threshold50": 0.998125
+    },
+    {
+      "split": "test",
+      "source": "vegetable_valid",
+      "samples": 1000,
+      "correct_original": 981,
+      "rate_original": 0.981,
+      "correct_threshold50": 1000,
+      "rate_threshold50": 1.0
+    },
+    {
+      "split": "validation",
+      "source": "cifar_known",
+      "samples": 800,
+      "correct_original": 800,
+      "rate_original": 1.0,
+      "correct_threshold50": 800,
+      "rate_threshold50": 1.0
+    },
+    {
+      "split": "validation",
+      "source": "vegetable_known",
+      "samples": 1600,
+      "correct_original": 1600,
+      "rate_original": 1.0,
+      "correct_threshold50": 1596,
+      "rate_threshold50": 0.9975
+    },
+    {
+      "split": "validation",
+      "source": "vegetable_valid",
+      "samples": 1000,
+      "correct_original": 983,
+      "rate_original": 0.983,
+      "correct_threshold50": 998,
+      "rate_threshold50": 0.998
+    }
+  ],
+  "offlineReviewPass": false
+}
