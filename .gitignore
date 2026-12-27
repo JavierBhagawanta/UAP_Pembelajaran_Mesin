@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pdm-python
+.python-version
+.env
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
+.env.*
+!.env.example
+*.log
+memory_report.json
+docs/pengukuran_ram_lokal.json
